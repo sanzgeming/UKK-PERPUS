@@ -46,7 +46,7 @@ class AnggotaController extends Controller
             'tgl_daftar' => 'required|date',
             'masa_aktif' => 'required|date',
             'fa' => 'required',
-            'keterangan' => 'required',
+            'keterangan' => 'nullable|string|max:50',
             'username' => 'required|unique:tbl_anggota,username',
             'password' => 'required|min:8',
         ]);

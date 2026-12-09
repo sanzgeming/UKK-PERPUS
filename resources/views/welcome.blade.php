@@ -118,7 +118,10 @@
     <!-- Navbar -->
     <nav class="navbar navbar-expand-lg bg-dark">
         <div class="container">
-            <a class="navbar-brand" href="#">Perpustakaan Sekolah</a>
+            <div class="d-flex align-items-center" style="gap: 12px;">
+                <img src="{{ asset('storage/images/octa.png') }}" alt="logo" style="height: 40px; width: auto;">
+                <a class="navbar-brand" href="#">Perpustakaan Sekolah</a>
+            </div>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
                 aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
@@ -145,7 +148,7 @@
                 <a href="#about" class="btn btn-success mt-3">Pelajari Lebih Lanjut</a>
             </div>
             <div class="right-content">
-                <img src="{{ asset('storage/images/lovepik.png') }}" alt="Library Image" class="img-fluid rounded">
+                <img src="{{ asset('storage/images/upi.png') }}" alt="Library Image" class="img-fluid rounded">
             </div>
         </div>
     </section>
@@ -200,21 +203,23 @@
                             <a href="#" class="text-light"><i class="bi bi-twitter"></i></a>
                         </li>
                         <li class="list-inline-item">
-                            <a href="https://www.instagram.com/smkantartika1sda?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" class="text-light"><i class="bi bi-instagram"></i></a>
+                            <a href="https://www.instagram.com/smkantartika1sda?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+                                class="text-light"><i class="bi bi-instagram"></i></a>
                         </li>
                         <li class="list-inline-item">
                             <a href="#" class="text-light"><i class="bi bi-linkedin"></i></a>
                         </li>
                         <li class="list-inline-item">
-                            <a href="https://youtube.com/@smkantartika1sidoarjo726?si=HVdGlSohXCPsBSlK" class="text-light"><i class="bi bi-youtube"></i></a>
+                            <a href="https://youtube.com/@smkantartika1sidoarjo726?si=HVdGlSohXCPsBSlK"
+                                class="text-light"><i class="bi bi-youtube"></i></a>
                         </li>
                     </ul>
                 </div>
 
                 <!-- Logo Sekolah Section -->
                 <div class="col-md-4 mb-4 text-center">
-                    <img src="{{ asset('storage/images/antartika.png') }}" alt="Logo Sekolah Antartika"
-                        class="img-fluid" style="max-width: 200px;">
+                    <img src="{{ asset('storage/images/octa.png') }}" alt="Logo Sekolah Antartika" class="img-fluid"
+                        style="max-width: 200px;">
                 </div>
 
                 <!-- Contact Us Section -->

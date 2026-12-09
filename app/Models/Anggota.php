@@ -35,4 +35,13 @@ class Anggota extends Model
     {
         return $this->belongsTo(JenisAnggota::class, 'id_jenis_anggota');
     }
+    public function setPasswordAttribute($value)
+    {
+        // jika password belum terenkripsi, otomatis Bcrypt
+        if (!empty($value) && !password_get_info($value)['algo']) {
+            $this->attributes['password'] = bcrypt($value);
+        } else {
+            $this->attributes['password'] = $value;
+        }
+    }
 }
